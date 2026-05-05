@@ -1,0 +1,82 @@
+# ==============================================================
+# OS Generated Files
+# ==============================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ==============================================================
+# Environment & Secrets (CRITICAL FOR SECURITY)
+# ==============================================================
+.env
+.env.*
+!.env.example
+secret.json
+credentials.json
+*.pem
+*.key
+
+# ==============================================================
+# Python & Bytecode
+# ==============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+wheels/
+*.whl
+
+# ==============================================================
+# Virtual Environments
+# ==============================================================
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+
+# ==============================================================
+# Project Specific (HPA)
+# ==============================================================
+# Vector Databases
+chroma_db/
+test_chroma_db/
+*.chroma/
+*.sqlite3
+
+# PDF Data (Ignore actual PDFs, but keep directory structure if needed)
+data/pdfs/*.pdf
+!data/pdfs/.gitkeep
+
+# ==============================================================
+# IDEs and Editors
+# ==============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.spyderproject
+.ropeproject
+
+# ==============================================================
+# Testing & Coverage
+# ==============================================================
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+.tox/
+coverage.xml
+*.log
